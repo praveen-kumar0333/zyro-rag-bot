@@ -1,15 +1,3 @@
-
-
-
-
-
-
-
-
-
-
-
-
 import streamlit as st
 import os
 
@@ -111,14 +99,3 @@ if user_query:
         with st.expander("📚 Sources"):
             for doc in result["sources"]:
                 st.write(doc.page_content)
-
-
-
-
-
-
-
-
-
-
-
